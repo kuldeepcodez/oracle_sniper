@@ -6,9 +6,8 @@ name: OCI A1 Sniper
 #  - the script redacts OCIDs / IPs / emails from everything it prints
 
 on:
-  #schedule:
-    # Every 15 min. GitHub cron is best-effort and can start a few minutes late.
-   # - cron: "*/15 * * * *"
+  # No GitHub schedule, by the owner's instruction. An external cron job
+  # (cron-job.org) dispatches this workflow; do not add a schedule trigger.
   workflow_dispatch:
 
 permissions:
